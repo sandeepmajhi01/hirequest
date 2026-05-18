@@ -1,0 +1,8 @@
+{
+  "name": "hirequest",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
